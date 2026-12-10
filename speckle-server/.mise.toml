@@ -8,7 +8,7 @@
 # From this dir:      mise run start
 
 [tools]
-node = "22.19.0"
+node = "latest"
 postgres = "16"
 redis = "latest"
 minio = "latest"
