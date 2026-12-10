@@ -5,7 +5,7 @@
 # From this dir:      mise run model:inspect
 
 [tools]
-python = "3.13"
+python = "latest"
 
 [env]
 PYTHONPATH = "src"
