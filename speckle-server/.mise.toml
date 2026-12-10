@@ -9,22 +9,22 @@
 
 [tools]
 node = "latest"
-postgres = "16"
+postgres = "latest"
 redis = "latest"
 minio = "latest"
 pitchfork = "latest"
 
 [env]
 _.file = [".env"]
-SPECKLE_VERSION = "2.31.0"
-SPECKLE_SERVER_VERSION = "2.31.0"
+SPECKLE_VERSION = "latest"
+SPECKLE_SERVER_VERSION = "latest"
 SPECKLE_SRC = "{{config_root}}/src"
 SPECKLE_DATA = "{{config_root}}/data"
 SPECKLE_LOGS = "{{config_root}}/data/logs"
 PGDATA = "{{config_root}}/data/postgres"
 MINIO_DATA = "{{config_root}}/data/minio"
 SPECKLE_ROOT = "{{config_root}}"
-SHARP_IGNORE_GLOBAL_LIBVIPS = "1"
+SHARP_IGNORE_GLOBAL_LIBVIPS = "latest"
 
 # ── Lifecycle (pitchfork) ────────────────────────────────────────────────────
 
